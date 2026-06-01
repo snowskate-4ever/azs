@@ -535,7 +535,7 @@ final class Almaz_ACF_Fields
             'fields' => [
                 ['key' => 'field_almaz_service_brand', 'label' => 'Бренд на плитке (коротко)', 'name' => 'brand_label', 'type' => 'text', 'instructions' => 'Напр. «ПНР», «Терминалы»'],
                 ['key' => 'field_almaz_service_tile_sub', 'label' => 'Подзаголовок на плитке', 'name' => 'tile_subtitle', 'type' => 'text'],
-                ['key' => 'field_almaz_service_anchor', 'label' => 'Якорь секции', 'name' => 'anchor_id', 'type' => 'text', 'instructions' => 'Латиница, без #: usluga-pnr'],
+                ['key' => 'field_almaz_service_anchor', 'label' => 'Якорь секции', 'name' => 'anchor_id', 'type' => 'text', 'instructions' => 'Латиница, без #: service-commissioning'],
                 ['key' => 'field_almaz_service_spotlight', 'label' => 'Текст блока «Узнать больше»', 'name' => 'spotlight_text', 'type' => 'textarea', 'rows' => 4],
                 ['key' => 'field_almaz_service_icon', 'label' => 'Иконка (SVG/PNG)', 'name' => 'icon', 'type' => 'image', 'return_format' => 'array'],
                 ['key' => 'field_almaz_service_teaser', 'label' => 'Краткое описание (карточка)', 'name' => 'teaser', 'type' => 'textarea', 'rows' => 3],

@@ -4,7 +4,9 @@ declare(strict_types=1);
 
 $phone = (string) almaz_option('phone');
 $phone_link = (string) almaz_option('phone_link', preg_replace('/\D+/', '', $phone));
-$header_cta_default = almaz_is_plex_layout() ? home_url('/#zayavka') : home_url('/kontakty/');
+$header_cta_default = almaz_is_plex_layout()
+    ? home_url('/#zayavka')
+    : (function_exists('almaz_contacts_url') ? almaz_contacts_url() : home_url('/contacts/'));
 $header_cta_label = almaz_is_plex_layout()
     ? (string) almaz_option('header_cta_label', __('Стать клиентом', 'almazservice'))
     : (string) almaz_option('header_cta_label', __('Получить расчёт', 'almazservice'));

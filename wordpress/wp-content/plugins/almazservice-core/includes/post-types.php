@@ -30,8 +30,8 @@ final class Almaz_Post_Types
             'menu_icon' => 'dashicons-hammer',
             'menu_position' => 21,
             'supports' => ['title', 'editor', 'thumbnail', 'excerpt', 'page-attributes', 'revisions'],
-            'has_archive' => 'uslugi',
-            'rewrite' => ['slug' => 'usluga', 'with_front' => false],
+            'has_archive' => Almaz_Slugs::ARCHIVE_SERVICES,
+            'rewrite' => ['slug' => Almaz_Slugs::ARCHIVE_SERVICES, 'with_front' => false],
             'show_in_nav_menus' => true,
         ]);
 
@@ -48,8 +48,8 @@ final class Almaz_Post_Types
             'menu_icon' => 'dashicons-building',
             'menu_position' => 22,
             'supports' => ['title', 'editor', 'thumbnail', 'excerpt', 'page-attributes', 'revisions'],
-            'has_archive' => 'proekty',
-            'rewrite' => ['slug' => 'proekt', 'with_front' => false],
+            'has_archive' => Almaz_Slugs::ARCHIVE_PROJECTS,
+            'rewrite' => ['slug' => Almaz_Slugs::ARCHIVE_PROJECTS, 'with_front' => false],
             'show_in_nav_menus' => true,
         ]);
 
@@ -61,7 +61,7 @@ final class Almaz_Post_Types
             'public' => true,
             'show_in_rest' => true,
             'hierarchical' => true,
-            'rewrite' => ['slug' => 'kategoriya-proekta', 'with_front' => false],
+            'rewrite' => ['slug' => Almaz_Slugs::TAX_PROJECT_CATEGORY, 'with_front' => false],
         ]);
     }
 

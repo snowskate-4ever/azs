@@ -24,8 +24,8 @@ final class Almaz_Activator
     private static function seed_structure(): void
     {
         $home_id = self::upsert_page('Главная', 'home', 'publish');
-        $about_id = self::upsert_page('О компании', 'o-kompanii', 'publish');
-        $contacts_id = self::upsert_page('Контакты', 'kontakty', 'publish');
+        $about_id = self::upsert_page('О компании', Almaz_Slugs::PAGE_ABOUT, 'publish');
+        $contacts_id = self::upsert_page('Контакты', Almaz_Slugs::PAGE_CONTACTS, 'publish');
 
         if ($home_id) {
             update_option('show_on_front', 'page');
@@ -42,6 +42,41 @@ final class Almaz_Activator
         self::seed_services();
         self::seed_menu($about_id, $contacts_id);
         self::seed_theme_defaults();
+        self::seed_contacts_demo($contacts_id);
+    }
+
+    /**
+     * Демо-контакты для локального просмотра (идемпотентно).
+     */
+    public static function seed_contacts_demo(?int $contacts_page_id = null): void
+    {
+        if (! function_exists('update_field')) {
+            return;
+        }
+
+        if (! (string) get_field('phone', 'option')) {
+            update_field('phone', '+7 (800) 000-00-00', 'option');
+            update_field('phone_link', '+78000000000', 'option');
+        }
+        if (! (string) get_field('email', 'option')) {
+            update_field('email', 'info@almazservice.ru', 'option');
+        }
+        if (! (string) get_field('address', 'option')) {
+            update_field('address', "г. Москва\nул. Примерная, д. 1, офис 100", 'option');
+        }
+
+        if ($contacts_page_id === null) {
+            $page = get_page_by_path(Almaz_Slugs::PAGE_CONTACTS, OBJECT, 'page');
+            $contacts_page_id = $page instanceof WP_Post ? (int) $page->ID : null;
+        }
+
+        if ($contacts_page_id && ! (string) get_field('contacts_intro', $contacts_page_id)) {
+            update_field(
+                'contacts_intro',
+                '<p>ООО «АлмазСервис» — проектирование, производство и пусконаладка инженерных систем. Оставьте заявку или позвоните — подготовим коммерческое предложение.</p>',
+                $contacts_page_id
+            );
+        }
     }
 
     private static function seed_theme_defaults(): void
@@ -79,15 +114,15 @@ final class Almaz_Activator
     private static function seed_services(): void
     {
         $services = [
-            ['Электрощиты', 'Проектирование и производство щитового оборудования.', 'Щиты', 'usluga-shchity'],
-            ['Пусконаладочные работы (ПНР)', 'Пусконаладка и сдача объектов под ключ.', 'ПНР', 'usluga-pnr'],
-            ['Терминалы АЗС', 'Терминалы самообслуживания для АЗС.', 'Терминалы', 'usluga-terminy'],
-            ['Автоматизация АЗС', 'Комплексная автоматизация заправочных комплексов.', 'АЗС', 'usluga-azs'],
-            ['Вентиляция', 'Промышленная вентиляция и климатические системы.', 'Вентиляция', 'usluga-vent'],
+            ['Электрощиты', 'Проектирование и производство щитового оборудования.', 'Щиты', 'service-panels', 'electrical-panels'],
+            ['Пусконаладочные работы (ПНР)', 'Пусконаладка и сдача объектов под ключ.', 'ПНР', 'service-commissioning', 'commissioning'],
+            ['Терминалы АЗС', 'Терминалы самообслуживания для АЗС.', 'Терминалы', 'service-terminals', 'fuel-terminals'],
+            ['Автоматизация АЗС', 'Комплексная автоматизация заправочных комплексов.', 'АЗС', 'service-gas-station', 'gas-station-automation'],
+            ['Вентиляция', 'Промышленная вентиляция и климатические системы.', 'Вентиляция', 'service-ventilation', 'ventilation'],
         ];
 
         $order = 0;
-        foreach ($services as [$title, $excerpt, $brand, $anchor]) {
+        foreach ($services as [$title, $excerpt, $brand, $anchor, $post_slug]) {
             $exists = get_page_by_title($title, OBJECT, 'service');
             if ($exists instanceof WP_Post) {
                 continue;
@@ -96,6 +131,7 @@ final class Almaz_Activator
             $id = wp_insert_post([
                 'post_type' => 'service',
                 'post_title' => $title,
+                'post_name' => $post_slug,
                 'post_status' => 'publish',
                 'post_excerpt' => $excerpt,
                 'menu_order' => $order++,
@@ -125,10 +161,10 @@ final class Almaz_Activator
         set_theme_mod('nav_menu_locations', $locations);
 
         $items = [
-            ['Услуги', 0, get_post_type_archive_link('service') ?: home_url('/uslugi/')],
-            ['Проекты', 0, get_post_type_archive_link('project') ?: home_url('/proekty/')],
-            ['О компании', $about_id ?: 0, home_url('/o-kompanii/')],
-            ['Контакты', $contacts_id ?: 0, home_url('/kontakty/')],
+            ['Услуги', 0, almaz_services_archive_url()],
+            ['Проекты', 0, almaz_projects_archive_url()],
+            ['О компании', $about_id ?: 0, almaz_about_url()],
+            ['Контакты', $contacts_id ?: 0, almaz_contacts_url()],
         ];
 
         foreach ($items as [$title, $object_id, $fallback_url]) {

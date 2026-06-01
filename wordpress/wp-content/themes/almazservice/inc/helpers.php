@@ -60,7 +60,7 @@ function almaz_service_anchor(WP_Post $post): string
         return sanitize_title($anchor);
     }
 
-    return 'usluga-' . $post->post_name;
+    return 'service-' . $post->post_name;
 }
 
 function almaz_service_brand(WP_Post $post): string
@@ -146,7 +146,7 @@ function almaz_primary_cta_link(): array
 {
     return almaz_link_array(
         almaz_option('primary_cta_url'),
-        home_url('/kontakty/'),
+        function_exists('almaz_contacts_url') ? almaz_contacts_url() : home_url('/contacts/'),
         (string) almaz_option('primary_cta_label', __('Получить расчёт', 'almazservice'))
     );
 }

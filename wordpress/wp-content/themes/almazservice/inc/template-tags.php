@@ -47,8 +47,8 @@ function almaz_nav_primary(): void
             echo '<nav class="site-nav"><ul class="site-nav__list">';
             echo '<li><a href="' . esc_url(get_post_type_archive_link('service')) . '">' . esc_html__('Услуги', 'almazservice') . '</a></li>';
             echo '<li><a href="' . esc_url(get_post_type_archive_link('project')) . '">' . esc_html__('Проекты', 'almazservice') . '</a></li>';
-            echo '<li><a href="' . esc_url(home_url('/o-kompanii/')) . '">' . esc_html__('О компании', 'almazservice') . '</a></li>';
-            echo '<li><a href="' . esc_url(home_url('/kontakty/')) . '">' . esc_html__('Контакты', 'almazservice') . '</a></li>';
+            echo '<li><a href="' . esc_url(function_exists('almaz_about_url') ? almaz_about_url() : home_url('/about/')) . '">' . esc_html__('О компании', 'almazservice') . '</a></li>';
+            echo '<li><a href="' . esc_url(function_exists('almaz_contacts_url') ? almaz_contacts_url() : home_url('/contacts/')) . '">' . esc_html__('Контакты', 'almazservice') . '</a></li>';
             echo '</ul></nav>';
         },
     ]);

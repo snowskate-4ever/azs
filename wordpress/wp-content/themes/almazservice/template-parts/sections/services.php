@@ -12,7 +12,7 @@ $title = (string) ($section['title'] ?? __('Услуги', 'almazservice'));
 $intro = (string) ($section['intro'] ?? '');
 $services = almaz_get_services_for_section($section);
 ?>
-<section class="section section--services" id="uslugi">
+<section class="section section--services" id="services">
     <div class="container">
         <h2 class="section__title"><?php echo esc_html($title); ?></h2>
         <?php if ($intro !== '') : ?>
