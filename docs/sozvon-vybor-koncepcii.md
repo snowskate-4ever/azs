@@ -2,6 +2,8 @@
 
 **Цель созвона (15–20 мин):** выбрать одну концепцию главной страницы — **A**, **B** или **C**.
 
+> **Решение (июнь 2026):** утверждена **концепция C**. См. [decision-concept-c.md](decision-concept-c.md).
+
 **Материалы:** Figma https://www.figma.com/design/cmOwLsjvrI5aHxHKqXckb4 · HTML-превью в `docs/previews/` (B и C — с UX как [PlexPoint](https://plexpoint.ru/))
 
 ---

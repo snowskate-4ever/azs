@@ -33,6 +33,7 @@ final class Almaz_Theme_Setup
         add_image_size('almaz-hero', 1280, 720, true);
 
         add_filter('body_class', static function (array $classes): array {
+            $classes[] = 'almaz-theme-c';
             if (is_front_page() && almaz_is_plex_layout()) {
                 $classes[] = 'almaz-layout-plex';
             }
@@ -52,9 +53,15 @@ final class Almaz_Theme_Setup
     public static function assets(): void
     {
         wp_enqueue_style(
+            'almazservice-fonts',
+            'https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap',
+            [],
+            null
+        );
+        wp_enqueue_style(
             'almazservice-base',
             ALMAZ_THEME_URI . '/assets/css/base.css',
-            [],
+            ['almazservice-fonts'],
             ALMAZ_THEME_VERSION
         );
         wp_enqueue_script(

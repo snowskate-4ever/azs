@@ -12,6 +12,10 @@
 | Созвон с заказчиком | [docs/sozvon-vybor-koncepcii.md](docs/sozvon-vybor-koncepcii.md) |
 | Stitch MCP в Cursor | [help/Настройка Google Stitch MCP в Cursor.md](help/Настройка%20Google%20Stitch%20MCP%20в%20Cursor.md) |
 
+## Концепция C (утверждено)
+
+Светлый минимализм + UX [PlexPoint](https://plexpoint.ru/). Подробнее: [docs/decision-concept-c.md](docs/decision-concept-c.md).
+
 ## Figma
 
 https://www.figma.com/design/cmOwLsjvrI5aHxHKqXckb4 — «АлмазСервис — 3 концепции главной»

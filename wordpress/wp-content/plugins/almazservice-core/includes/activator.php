@@ -41,6 +41,21 @@ final class Almaz_Activator
 
         self::seed_services();
         self::seed_menu($about_id, $contacts_id);
+        self::seed_theme_defaults();
+    }
+
+    private static function seed_theme_defaults(): void
+    {
+        if (! function_exists('update_field')) {
+            return;
+        }
+
+        update_field('home_layout', 'plex', 'option');
+        update_field('visual_concept', 'C', 'option');
+        update_field('header_cta_label', 'Стать клиентом', 'option');
+        update_field('header_feedback_label', 'Обратная связь', 'option');
+        update_field('primary_cta_label', 'Получить расчёт', 'option');
+        update_field('footer_cta_title', 'Первый шаг к сотрудничеству — оставьте заявку', 'option');
     }
 
     private static function upsert_page(string $title, string $slug, string $status, string $content = ''): ?int

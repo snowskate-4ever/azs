@@ -2,88 +2,48 @@
 <html lang="ru">
 <head>
   <meta charset="utf-8">
-  <title>АлмазСервис — C + UX PlexPoint</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>АлмазСервис — Концепция C (production reference)</title>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../wordpress/wp-content/themes/almazservice/assets/css/base.css">
   <style>
-    :root { --bg:#FAFAF8; --surface:#fff; --text:#1A202C; --muted:#718096; --primary:#C05621; --border:#E8E4DE; }
-    * { box-sizing:border-box; margin:0; padding:0; }
-    body { font-family:Inter,sans-serif; background:var(--bg); color:var(--text); width:1440px; }
-    .wrap { padding:0 80px 64px; }
-    .tag { font-size:11px; color:#A0AEC0; padding:12px 0 0; }
-    header { display:flex; align-items:center; justify-content:space-between; padding:16px 0; border-bottom:1px solid var(--border); position:sticky; top:0; background:var(--bg); z-index:5; }
-    .logo { font-weight:700; font-size:20px; color:#2D3748; }
-    nav { display:flex; gap:24px; font-size:14px; color:var(--muted); }
-    .head-r { display:flex; gap:12px; align-items:center; }
-    .btn { padding:12px 24px; border-radius:4px; font-weight:600; font-size:14px; border:none; cursor:pointer; text-decoration:none; display:inline-block; }
-    .btn-p { background:var(--primary); color:#fff; }
-    .btn-g { background:transparent; color:#2D3748; border:1px solid var(--border); }
-    .intro { text-align:center; padding:56px 0 28px; }
-    .intro h1 { font-size:36px; line-height:1.2; max-width:820px; margin:0 auto 28px; font-weight:700; }
-    .tiles { display:grid; grid-template-columns:1fr 1fr; gap:20px; }
-    .tile { display:grid; grid-template-columns:120px 1fr; gap:16px; padding:20px; background:var(--surface); border:1px solid var(--border); text-decoration:none; color:inherit; }
-    .tile-ph { background:#F0EDE8; border-radius:4px; min-height:90px; }
-    .tile-brand { color:var(--primary); font-size:11px; font-weight:700; letter-spacing:.06em; text-transform:uppercase; }
-    .tile-title { font-weight:600; display:block; margin:6px 0; }
-    .tile-sub { font-size:13px; color:var(--muted); display:block; }
-    .tile-more { font-size:13px; color:var(--primary); margin-top:8px; display:block; }
-    .spot { display:grid; grid-template-columns:1fr 1fr; gap:40px; align-items:center; padding:56px 0; border-top:1px solid var(--border); }
-    .spot.rev { direction:rtl; } .spot.rev > * { direction:ltr; }
-    .spot-ph { min-height:240px; background:#F0EDE8; border-radius:4px; }
-    .spot-eyebrow { color:var(--primary); font-size:12px; font-weight:600; text-transform:uppercase; margin-bottom:12px; }
-    .spot h2 { font-size:26px; margin-bottom:12px; }
-    .spot p { color:var(--muted); line-height:1.65; margin-bottom:20px; }
-    .lead { padding:56px 0; background:#fff; margin:0 -80px; padding-left:80px; padding-right:80px; border-top:1px solid var(--border); }
-    .lead h2 { font-size:26px; margin-bottom:8px; }
-    .lead > p { color:var(--muted); margin-bottom:24px; }
-    .form label { display:block; font-size:13px; margin-bottom:6px; }
-    .form input { width:100%; max-width:400px; padding:10px; margin-bottom:16px; border:1px solid var(--border); border-radius:4px; }
-    .checks { list-style:none; margin:12px 0 24px; }
-    .checks li { margin:8px 0; }
-    footer { margin-top:40px; font-size:12px; color:#A0AEC0; }
-    .foot-cta { background:#2D3748; color:#fff; padding:36px 40px; margin-bottom:28px; display:flex; justify-content:space-between; align-items:center; }
+    .demo-tag { font-size: 11px; color: #A0AEC0; padding: 12px 0; text-align: center; }
+    .demo-wrap { padding-bottom: 2rem; }
   </style>
 </head>
-<body>
-  <div class="wrap">
-    <p class="tag">Концепция C (light/terracotta) · поведение как PlexPoint · 1440px</p>
-    <header>
-      <div class="logo">АлмазСервис</div>
-      <nav><span>Услуги</span><span>Проекты</span><span>О компании</span><span>Контакты</span></nav>
-      <div class="head-r">
-        <a class="btn btn-g" href="#zayavka">Обратная связь</a>
-        <a class="btn btn-p" href="#zayavka">Стать клиентом</a>
+<body class="almaz-theme-c almaz-layout-plex">
+  <p class="demo-tag container">Референс концепции C · те же стили, что в теме WordPress</p>
+  <div class="demo-wrap">
+    <header class="site-header">
+      <div class="container site-header__inner">
+        <a class="site-logo" href="#">АлмазСервис</a>
+        <nav class="site-nav" id="site-nav-panel"><ul class="site-nav__list"><li><a href="#">Услуги</a></li><li><a href="#">Проекты</a></li><li><a href="#">О компании</a></li><li><a href="#">Контакты</a></li></ul></nav>
+        <div class="site-header__actions">
+          <a class="btn btn--ghost btn--sm" href="#zayavka">Обратная связь</a>
+          <a class="site-header__phone" href="tel:+78000000000">+7 (800) 000-00-00</a>
+          <a class="btn btn--primary btn--sm" href="#zayavka">Стать клиентом</a>
+          <button type="button" class="site-header__burger" aria-label="Меню"><span></span></button>
+        </div>
       </div>
     </header>
-    <section class="intro">
-      <h1>Электрощиты, автоматизация АЗС и ПНР под ключ</h1>
-      <a class="btn btn-p" href="#zayavka">Стать клиентом</a>
-    </section>
-    <section class="tiles">
-      <a class="tile" href="#usluga-shchity"><div class="tile-ph"></div><div><span class="tile-brand">Щиты</span><span class="tile-title">Электрощиты</span><span class="tile-sub">Проектирование и производство</span><span class="tile-more">Узнать больше</span></div></a>
-      <a class="tile" href="#usluga-pnr"><div class="tile-ph"></div><div><span class="tile-brand">ПНР</span><span class="tile-title">Пусконаладка</span><span class="tile-sub">Сдача под ключ</span><span class="tile-more">Узнать больше</span></div></a>
-      <a class="tile" href="#usluga-terminy"><div class="tile-ph"></div><div><span class="tile-brand">Терминалы</span><span class="tile-title">Терминалы АЗС</span><span class="tile-sub">Самообслуживание</span><span class="tile-more">Узнать больше</span></div></a>
-      <a class="tile" href="#usluga-azs"><div class="tile-ph"></div><div><span class="tile-brand">АЗС</span><span class="tile-title">Автоматизация АЗС</span><span class="tile-sub">Комплексы под ключ</span><span class="tile-more">Узнать больше</span></div></a>
-    </section>
-    <section class="spot" id="usluga-shchity"><div class="spot-ph"></div><div><p class="spot-eyebrow">Щиты</p><h2>Электрощитовое оборудование</h2><p>Проектирование, сборка и поставка для промышленности.</p><a class="btn btn-p" href="#">Узнать больше</a></div></section>
-    <section class="spot rev" id="usluga-azs"><div class="spot-ph"></div><div><p class="spot-eyebrow">АЗС</p><h2>Автоматизация АЗС</h2><p>Терминалы, ПО и интеграция под ключ.</p><a class="btn btn-p" href="#">Узнать больше</a></div></section>
-    <section class="lead" id="zayavka">
-      <h2>Оставьте заявку</h2>
-      <p>Свяжемся с вами в ближайшее время</p>
-      <div class="form">
-        <label>Телефон</label><input type="tel">
-        <label>Населённый пункт</label><input type="text">
-        <p style="margin:16px 0 8px;font-weight:600">Что вас интересует?</p>
-        <ul class="checks">
-          <li><label><input type="checkbox"> Электрощиты</label></li>
-          <li><label><input type="checkbox"> ПНР</label></li>
-          <li><label><input type="checkbox"> Терминалы АЗС</label></li>
-          <li><label><input type="checkbox"> Автоматизация АЗС</label></li>
-        </ul>
-        <button class="btn btn-p">Оставить заявку</button>
-      </div>
-    </section>
-    <div class="foot-cta"><p style="font-size:18px">Первый шаг к сотрудничеству</p><a class="btn btn-p" href="#zayavka" style="background:#fff;color:#2D3748">Оставить заявку</a></div>
-    <footer>© ООО «АлмазСервис»</footer>
+    <main class="site-main">
+      <section class="plex-intro"><div class="container"><h1 class="plex-intro__title">Электрощиты, автоматизация АЗС и ПНР под ключ</h1><div class="plex-intro__cta"><a class="btn btn--primary btn--lg" href="#zayavka">Стать клиентом</a></div></div></section>
+      <section class="plex-tiles"><div class="container"><div class="plex-tiles__grid">
+        <a class="plex-tile" href="#usluga-shchity"><div class="plex-tile__media"><span class="plex-tile__ph"></span></div><div><span class="plex-tile__brand">Щиты</span><span class="plex-tile__title">Электрощиты</span><span class="plex-tile__sub">Проектирование и производство</span><span class="plex-tile__more">Узнать больше</span></div></a>
+        <a class="plex-tile" href="#usluga-pnr"><div class="plex-tile__media"><span class="plex-tile__ph"></span></div><div><span class="plex-tile__brand">ПНР</span><span class="plex-tile__title">Пусконаладка</span><span class="plex-tile__sub">Сдача под ключ</span><span class="plex-tile__more">Узнать больше</span></div></a>
+        <a class="plex-tile" href="#usluga-terminy"><div class="plex-tile__media"><span class="plex-tile__ph"></span></div><div><span class="plex-tile__brand">Терминалы</span><span class="plex-tile__title">Терминалы АЗС</span><span class="plex-tile__sub">Самообслуживание</span><span class="plex-tile__more">Узнать больше</span></div></a>
+        <a class="plex-tile" href="#usluga-azs"><div class="plex-tile__media"><span class="plex-tile__ph"></span></div><div><span class="plex-tile__brand">АЗС</span><span class="plex-tile__title">Автоматизация АЗС</span><span class="plex-tile__sub">Комплексы под ключ</span><span class="plex-tile__more">Узнать больше</span></div></a>
+        <a class="plex-tile" href="#usluga-vent"><div class="plex-tile__media"><span class="plex-tile__ph"></span></div><div><span class="plex-tile__brand">Вентиляция</span><span class="plex-tile__title">Промышленная вентиляция</span><span class="plex-tile__sub">Климатические системы</span><span class="plex-tile__more">Узнать больше</span></div></a>
+      </div></div></section>
+      <section class="plex-spotlight" id="usluga-shchity"><div class="container plex-spotlight__inner"><div class="plex-spotlight__media"><div class="plex-spotlight__ph">Фото</div></div><div class="plex-spotlight__content"><p class="plex-spotlight__eyebrow">Щиты</p><h2 class="plex-spotlight__title">Электрощитовое оборудование</h2><p class="plex-spotlight__text">Проектирование, сборка и поставка для промышленности и АЗС.</p><a class="btn btn--primary" href="#">Узнать больше</a></div></div></section>
+      <section class="plex-spotlight plex-spotlight--reverse" id="usluga-azs"><div class="container plex-spotlight__inner"><div class="plex-spotlight__media"><div class="plex-spotlight__ph">Фото</div></div><div class="plex-spotlight__content"><p class="plex-spotlight__eyebrow">АЗС</p><h2 class="plex-spotlight__title">Автоматизация АЗС</h2><p class="plex-spotlight__text">Терминалы, ПО и интеграция под ключ.</p><a class="btn btn--primary" href="#">Узнать больше</a></div></div></section>
+      <section class="plex-lead" id="zayavka"><div class="container"><header class="plex-lead__head"><h2 class="plex-lead__title">Оставьте заявку</h2><p class="plex-lead__sub">Свяжемся с вами в ближайшее время</p></header><form class="almaz-lead-form"><p class="almaz-lead-form__row"><label for="p">Телефон</label><input id="p" type="tel" name="phone"></p><p class="almaz-lead-form__row"><label for="c">Населённый пункт</label><input id="c" type="text" name="city"></p><fieldset class="almaz-lead-form__checks"><legend>Что вас интересует?</legend><ul><li><label><input type="checkbox"> Электрощиты</label></li><li><label><input type="checkbox"> ПНР</label></li><li><label><input type="checkbox"> Терминалы АЗС</label></li><li><label><input type="checkbox"> Автоматизация АЗС</label></li><li><label><input type="checkbox"> Вентиляция</label></li></ul></fieldset><button type="button" class="btn btn--primary btn--lg">Оставить заявку</button></form></div></section>
+    </main>
+    <footer class="site-footer site-footer--plex">
+      <div class="site-footer__cta-bar"><div class="container"><p class="site-footer__cta-title">Первый шаг к сотрудничеству — оставьте заявку</p><div class="site-footer__cta-actions"><a class="btn btn--primary" href="#zayavka">Получить расчёт</a><a class="btn btn--outline" href="#zayavka">Оставить заявку</a></div></div></div>
+      <div class="container site-footer__inner"><div class="site-footer__brand"><a class="site-logo" href="#">АлмазСервис</a><p class="site-footer__copy">© ООО «АлмазСервис»</p></div></div>
+    </footer>
   </div>
+  <script src="../../wordpress/wp-content/themes/almazservice/assets/js/site.js"></script>
 </body>
 </html>

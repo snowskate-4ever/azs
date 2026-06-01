@@ -90,7 +90,7 @@ final class Almaz_ACF_Fields
                     'label' => 'Кнопка в шапке',
                     'name' => 'header_cta_label',
                     'type' => 'text',
-                    'default_value' => 'Получить расчёт',
+                    'default_value' => 'Стать клиентом',
                 ],
                 [
                     'key' => 'field_almaz_header_cta_url',
@@ -129,6 +129,15 @@ final class Almaz_ACF_Fields
                     'name' => 'primary_cta_label',
                     'type' => 'text',
                     'default_value' => 'Получить расчёт',
+                ],
+                [
+                    'key' => 'field_almaz_visual_concept',
+                    'label' => 'Визуальная концепция',
+                    'name' => 'visual_concept',
+                    'type' => 'select',
+                    'choices' => ['C' => 'C — Светлый минимализм (утверждено)'],
+                    'default_value' => 'C',
+                    'instructions' => 'Утверждено заказчиком. Стили темы зафиксированы под C.',
                 ],
                 [
                     'key' => 'field_almaz_primary_cta_url',
