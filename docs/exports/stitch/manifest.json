@@ -1,0 +1,35 @@
+{
+  "stitchProjectId": "421277114680812838",
+  "stitchProjectName": "projects/421277114680812838",
+  "title": "АлмазСервис — концепции",
+  "generatedAt": "2026-06-01",
+  "screens": [
+    {
+      "label": "A",
+      "concept": "Корпоративный холодный",
+      "promptFile": "docs/stitch/01-prompt-A-korporativnyj.txt",
+      "png": "docs/exports/stitch-concept-a-1440.png",
+      "stitchTitle": "Главная страница «АлмазСервис»"
+    },
+    {
+      "label": "B",
+      "concept": "Industrial Dark",
+      "promptFile": "docs/stitch/02-prompt-B-industrial-dark.txt",
+      "png": "docs/exports/stitch-concept-b-1440.png",
+      "stitchTitle": "Главная «АлмазСервис» — Dark Tech"
+    },
+    {
+      "label": "C",
+      "concept": "Светлый минимализм",
+      "promptFile": "docs/stitch/03-prompt-C-minimalizm.txt",
+      "png": "docs/exports/stitch-concept-c-1440.png",
+      "stitchTitle": "Главная страница «АлмазСервис» — Premium Light"
+    }
+  ],
+  "figmaFile": "https://www.figma.com/design/cmOwLsjvrI5aHxHKqXckb4",
+  "figmaFrames": [
+    "A — Корпоративный холодный",
+    "B — Industrial Dark",
+    "C — Светлый минимализм"
+  ]
+}

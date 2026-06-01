@@ -1,0 +1,15 @@
+{
+  "content": [
+    {
+      "text": "{\"name\":\"projects/421277114680812838\",\"title\":\"АлмазСервис — концепции\",\"visibility\":\"PRIVATE\",\"projectType\":\"PROJECT_DESIGN\",\"origin\":\"STITCH\"}",
+      "type": "text"
+    }
+  ],
+  "structuredContent": {
+    "name": "projects/421277114680812838",
+    "origin": "STITCH",
+    "projectType": "PROJECT_DESIGN",
+    "title": "АлмазСервис — концепции",
+    "visibility": "PRIVATE"
+  }
+}

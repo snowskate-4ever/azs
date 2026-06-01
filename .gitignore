@@ -1,0 +1,15 @@
+.cursor/mcp.json
+.env
+.env.local
+*.log
+.DS_Store
+Thumbs.db
+
+# Stitch raw API dumps (large)
+docs/exports/stitch/generate-*-raw.json
+docs/exports/stitch/tools-list.json
+
+# OS / editor
+Thumbs.db
+.idea/
+.vscode/

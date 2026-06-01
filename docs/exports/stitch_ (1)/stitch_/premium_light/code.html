@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="ru"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>АлмазСервис — Электрощитовое оборудование и автоматизация АЗС</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "error-container": "#ffdad6",
+                        "background": "#fff8f6",
+                        "on-primary-container": "#fffeff",
+                        "tertiary-fixed-dim": "#85cfff",
+                        "primary-fixed-dim": "#ffb596",
+                        "outline": "#8a7268",
+                        "on-surface-variant": "#57423a",
+                        "primary-container": "#c05621",
+                        "tertiary-container": "#007eb1",
+                        "on-surface": "#241915",
+                        "secondary": "#555f71",
+                        "on-secondary-fixed-variant": "#3d4759",
+                        "surface-container-highest": "#f3ded7",
+                        "surface-container-low": "#fff1ec",
+                        "surface-variant": "#f3ded7",
+                        "inverse-surface": "#3a2e29",
+                        "surface-tint": "#a14009",
+                        "secondary-container": "#d6e0f6",
+                        "on-primary-fixed": "#360f00",
+                        "on-primary-fixed-variant": "#7d2d00",
+                        "on-tertiary-container": "#ffffff",
+                        "surface": "#fff8f6",
+                        "on-tertiary-fixed-variant": "#004c6c",
+                        "secondary-fixed-dim": "#bdc7dc",
+                        "on-error-container": "#93000a",
+                        "surface-dim": "#ead6ce",
+                        "surface-bright": "#fff8f6",
+                        "primary": "#9f3e07",
+                        "on-background": "#241915",
+                        "on-error": "#ffffff",
+                        "secondary-fixed": "#d9e3f9",
+                        "tertiary-fixed": "#c7e7ff",
+                        "error": "#ba1a1a",
+                        "surface-container-lowest": "#ffffff",
+                        "inverse-on-surface": "#ffede7",
+                        "inverse-primary": "#ffb596",
+                        "on-primary": "#ffffff",
+                        "on-tertiary-fixed": "#001e2e",
+                        "on-tertiary": "#ffffff",
+                        "surface-container": "#ffeae2",
+                        "on-secondary-fixed": "#121c2c",
+                        "primary-fixed": "#ffdbcd",
+                        "on-secondary-container": "#596376",
+                        "surface-container-high": "#f9e4dc",
+                        "tertiary": "#00648d",
+                        "outline-variant": "#dec0b5",
+                        "on-secondary": "#ffffff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "margin-desktop": "64px",
+                        "gutter": "24px",
+                        "xl": "80px",
+                        "sm": "12px",
+                        "xs": "4px",
+                        "md": "24px",
+                        "margin-mobile": "16px",
+                        "lg": "48px",
+                        "base": "8px"
+                    },
+                    "fontFamily": {
+                        "label-md": ["Inter"],
+                        "headline-xl": ["Inter"],
+                        "headline-lg-mobile": ["Inter"],
+                        "headline-md": ["Inter"],
+                        "body-md": ["Inter"],
+                        "label-sm": ["Inter"],
+                        "headline-lg": ["Inter"],
+                        "body-lg": ["Inter"]
+                    },
+                    "fontSize": {
+                        "label-md": ["14px", {"lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                        "headline-xl": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "headline-lg-mobile": ["24px", {"lineHeight": "32px", "fontWeight": "700"}],
+                        "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                        "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                        "label-sm": ["12px", {"lineHeight": "16px", "fontWeight": "500"}],
+                        "headline-lg": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+                        "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            background-color: #FAFAF8;
+            color: #2D3748;
+            font-family: 'Inter', sans-serif;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .thin-border {
+            border: 1px solid #E8E4DE;
+        }
+        .terracotta-button {
+            background-color: #C05621;
+            color: #FFFFFF;
+            transition: all 0.2s ease;
+        }
+        .terracotta-button:hover {
+            background-color: #A14009;
+        }
+        .charcoal-outline {
+            border: 1px solid #2D3748;
+            color: #2D3748;
+        }
+    </style>
+</head>
+<body class="antialiased">
+<!-- TopNavBar -->
+<header class="fixed top-0 w-full z-50 bg-surface dark:bg-surface-dim border-b border-outline-variant dark:border-outline">
+<div class="flex justify-between items-center px-margin-desktop py-4 max-w-[1440px] mx-auto">
+<div class="font-headline-md text-headline-md text-primary dark:text-primary-fixed-dim tracking-tight cursor-pointer">
+                АлмазСервис
+            </div>
+<nav class="hidden md:flex items-center gap-xl font-body-md text-body-md">
+<a class="text-primary dark:text-primary-fixed-dim border-b-2 border-primary dark:border-primary-fixed-dim pb-1 hover:text-primary transition-colors duration-200" href="#">Услуги</a>
+<a class="text-on-surface-variant dark:text-on-secondary-fixed-variant hover:text-primary transition-colors duration-200" href="#">Проекты</a>
+<a class="text-on-surface-variant dark:text-on-secondary-fixed-variant hover:text-primary transition-colors duration-200" href="#">О компании</a>
+<a class="text-on-surface-variant dark:text-on-secondary-fixed-variant hover:text-primary transition-colors duration-200" href="#">Контакты</a>
+</nav>
+<div class="font-body-md text-body-md text-primary dark:text-primary-fixed-dim font-semibold">
+                +7 (800) 000-00-00
+            </div>
+</div>
+</header>
+<main class="mt-[72px]">
+<!-- Hero Section -->
+<section class="px-margin-desktop py-lg max-w-[1440px] mx-auto">
+<div class="bg-[#F0EDE8] rounded-lg overflow-hidden flex flex-col md:flex-row items-center min-h-[560px]">
+<div class="w-full md:w-1/2 p-xl lg:p-[80px]">
+<h1 class="font-headline-xl text-headline-xl text-on-surface mb-md">
+                        Электрощиты, автоматизация АЗС и ПНР под ключ
+                    </h1>
+<p class="font-body-lg text-body-lg text-secondary mb-lg max-w-[500px]">
+                        Более 10 лет опыта в проектировании и сборке промышленного оборудования. Обеспечиваем надежность и технологичность ваших объектов по всей России.
+                    </p>
+<div class="flex flex-wrap gap-md">
+<button class="terracotta-button font-label-md text-label-md px-lg py-sm rounded-lg active:opacity-80">
+                            Получить расчёт
+                        </button>
+<button class="charcoal-outline font-label-md text-label-md px-lg py-sm rounded-lg hover:bg-[#2D3748] hover:text-white transition-colors duration-200">
+                            Наши проекты
+                        </button>
+</div>
+</div>
+<div class="w-full md:w-1/2 h-full min-h-[400px] relative">
+<img alt="Промышленный электрощит" class="absolute inset-0 w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/AP1WRLtTv_MKZXsVTUFGzGqIZGTzUDXo-6TaAopYCydgoSeqV3Cgsn3ECjCe_2w8NemX9TNhUviAZURRjOB6MANikTE4Akz0UP3qj8kBltP_KOT0PVzoNdaV1NOr0oy7PeVQsXLBPtzevWcFT8wWv-VpbHqSlYJmMKGCGYMTTSbTFvFyW0WWBYfNjFI1yaVenBi2to0M2VCXtZ2FChzmMQKbyJVHI6O5y6pado49lE3L04Vqkht7CR7pLzQ_aQ"/>
+</div>
+</div>
+</section>
+<!-- Stats Section -->
+<section class="bg-surface-container-lowest py-xl border-y border-outline-variant">
+<div class="max-w-[1440px] mx-auto px-margin-desktop grid grid-cols-2 md:grid-cols-4 gap-gutter text-center">
+<div class="flex flex-col gap-xs">
+<span class="font-headline-lg text-headline-lg text-primary">10+ лет</span>
+<span class="font-label-md text-label-md text-secondary uppercase tracking-wider">на рынке</span>
+</div>
+<div class="flex flex-col gap-xs">
+<span class="font-headline-lg text-headline-lg text-primary">5 направлений</span>
+<span class="font-label-md text-label-md text-secondary uppercase tracking-wider">деятельности</span>
+</div>
+<div class="flex flex-col gap-xs">
+<span class="font-headline-lg text-headline-lg text-primary">24ч</span>
+<span class="font-label-md text-label-md text-secondary uppercase tracking-wider">расчет сметы</span>
+</div>
+<div class="flex flex-col gap-xs">
+<span class="font-headline-lg text-headline-lg text-primary">Вся РФ</span>
+<span class="font-label-md text-label-md text-secondary uppercase tracking-wider">регионы охвата</span>
+</div>
+</div>
+</section>
+<!-- Services Grid -->
+<section class="px-margin-desktop py-xl max-w-[1440px] mx-auto">
+<h2 class="font-headline-lg text-headline-lg text-on-surface mb-lg text-center md:text-left">Наши услуги</h2>
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter">
+<!-- Large Card 1 -->
+<div class="md:col-span-8 bg-surface-container-lowest thin-border rounded-lg overflow-hidden flex flex-col md:flex-row group hover:border-primary transition-colors duration-300">
+<div class="p-md md:w-1/2 flex flex-col justify-between">
+<div>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-sm">Электрощитовое оборудование</h3>
+<p class="font-body-md text-body-md text-secondary">Сборка ГРЩ, ВРУ, щитов автоматики любой сложности по вашим схемам или нашим проектам.</p>
+</div>
+<div class="mt-md">
+<span class="material-symbols-outlined text-primary group-hover:translate-x-2 transition-transform duration-300">arrow_forward</span>
+</div>
+</div>
+<div class="md:w-1/2 h-[240px] md:h-auto">
+<img class="w-full h-full object-cover" data-alt="A high-resolution industrial close-up of a meticulously wired electrical control panel with numerous colorful cables, circuit breakers, and digital displays. The lighting is bright and even, highlighting the technical precision and clean arrangement within a professional manufacturing facility. The overall mood is one of engineered reliability and high-tech efficiency in a clean, modern workshop setting." src="https://lh3.googleusercontent.com/aida/AP1WRLtTv_MKZXsVTUFGzGqIZGTzUDXo-6TaAopYCydgoSeqV3Cgsn3ECjCe_2w8NemX9TNhUviAZURRjOB6MANikTE4Akz0UP3qj8kBltP_KOT0PVzoNdaV1NOr0oy7PeVQsXLBPtzevWcFT8wWv-VpbHqSlYJmMKGCGYMTTSbTFvFyW0WWBYfNjFI1yaVenBi2to0M2VCXtZ2FChzmMQKbyJVHI6O5y6pado49lE3L04Vqkht7CR7pLzQ_aQ"/>
+</div>
+</div>
+<!-- Small Card 1 -->
+<div class="md:col-span-4 bg-surface-container-lowest thin-border rounded-lg p-md flex flex-col justify-between group hover:border-primary transition-colors duration-300">
+<div>
+<div class="w-12 h-12 bg-primary-container text-white flex items-center justify-center rounded-lg mb-md">
+<span class="material-symbols-outlined">settings_suggest</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-sm">Пусконаладочные работы (ПНР)</h3>
+<p class="font-body-md text-body-md text-secondary">Комплексная настройка систем автоматизации и ввод оборудования в эксплуатацию.</p>
+</div>
+<div class="mt-md self-end">
+<span class="material-symbols-outlined text-primary group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</div>
+</div>
+<!-- Small Card 2 -->
+<div class="md:col-span-4 bg-surface-container-lowest thin-border rounded-lg p-md flex flex-col justify-between group hover:border-primary transition-colors duration-300">
+<div>
+<div class="w-12 h-12 bg-secondary-container text-on-secondary-container flex items-center justify-center rounded-lg mb-md">
+<span class="material-symbols-outlined">air</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-sm">Промышленная вентиляция</h3>
+<p class="font-body-md text-body-md text-secondary">Проектирование и монтаж систем воздухообмена для производственных помещений.</p>
+</div>
+<div class="mt-md self-end">
+<span class="material-symbols-outlined text-primary group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</div>
+</div>
+<!-- Large Card 2 -->
+<div class="md:col-span-8 bg-surface-container-lowest thin-border rounded-lg overflow-hidden flex flex-col md:flex-row group hover:border-primary transition-colors duration-300">
+<div class="md:w-1/2 h-[240px] md:h-auto order-2 md:order-1">
+<img class="w-full h-full object-cover" data-alt="A modern, automated fuel station at night, featuring sleek, minimalist fuel dispensers with large integrated digital screens. The station's architecture is clean and futuristic with cool-toned blue LED accent lighting under the canopy, contrasting against a deep twilight sky. The ground is dark and reflective, suggesting recent rain, emphasizing the premium and high-tech nature of the automated infrastructure." src="https://lh3.googleusercontent.com/aida/AP1WRLsy8jXMZeSrLSBCTK6v6qpHiqejs8krjAgkHTjXmUBD_Q5pKae7DX3-wiOo4P40iXEcu7Fs0cEx82uUYNBgULyePaw-RBX-NM5NeU80GZolYc9-A7n0u1IFhJ5HaCP0sPyjSyi74jsFVF3RsU6cz3t501DYklLY6gTpxXvgLv9U0ihK4Ly8gdlPZi1Tsm5wcMXYdzIGK6xlo5MzhTgZ8GT24dM_eGFurorutWjyYZkJg38BC5r6ypsU"/>
+</div>
+<div class="p-md md:w-1/2 flex flex-col justify-between order-1 md:order-2">
+<div>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-sm">Автоматизация АЗС и Терминалы</h3>
+<p class="font-body-md text-body-md text-secondary">Внедрение систем самообслуживания и полной автоматизации процессов на автозаправочных станциях.</p>
+</div>
+<div class="mt-md">
+<span class="material-symbols-outlined text-primary group-hover:translate-x-2 transition-transform duration-300">arrow_forward</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- CTA Banner -->
+<section class="px-margin-desktop py-xl max-w-[1440px] mx-auto">
+<div class="bg-[#2D3748] rounded-lg p-lg md:p-[80px] text-white relative overflow-hidden">
+<div class="relative z-10 grid md:grid-cols-2 gap-xl items-center">
+<div>
+<h2 class="font-headline-xl text-headline-xl mb-md">Готовы начать проект?</h2>
+<p class="font-body-lg text-body-lg opacity-80">
+                            Оставьте заявку на бесплатный расчет стоимости. Наш инженер свяжется с вами в течение 24 часов для уточнения деталей.
+                        </p>
+</div>
+<form class="flex flex-col gap-md">
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-md">
+<div class="flex flex-col gap-xs">
+<label class="font-label-sm text-label-sm text-surface-variant uppercase">Имя</label>
+<input class="bg-white/10 border border-white/20 rounded-lg px-md py-sm text-white placeholder-white/40 focus:outline-none focus:border-primary transition-colors" placeholder="Иван Иванов" type="text"/>
+</div>
+<div class="flex flex-col gap-xs">
+<label class="font-label-sm text-label-sm text-surface-variant uppercase">Телефон</label>
+<input class="bg-white/10 border border-white/20 rounded-lg px-md py-sm text-white placeholder-white/40 focus:outline-none focus:border-primary transition-colors" placeholder="+7 (___) ___-__-__" type="tel"/>
+</div>
+</div>
+<button class="terracotta-button font-label-md text-label-md py-md rounded-lg uppercase tracking-widest font-bold" type="submit">
+                            Получить предложение
+                        </button>
+</form>
+</div>
+<!-- Abstract visual element -->
+<div class="absolute right-[-100px] top-[-100px] w-[400px] h-[400px] border-[1px] border-white/10 rounded-full"></div>
+<div class="absolute right-[-50px] top-[-50px] w-[200px] h-[200px] border-[1px] border-white/10 rounded-full"></div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-low dark:bg-surface-container-lowest border-t border-outline-variant dark:border-outline">
+<div class="flex flex-col md:flex-row justify-between items-center px-margin-desktop py-lg max-w-[1440px] mx-auto gap-md">
+<div class="flex flex-col items-center md:items-start gap-xs">
+<span class="font-headline-sm text-headline-sm text-on-surface dark:text-surface-bright">АлмазСервис</span>
+<span class="font-label-sm text-label-sm text-secondary dark:text-secondary-fixed-dim">© 2024 АлмазСервис. Все права защищены.</span>
+</div>
+<div class="flex flex-wrap justify-center gap-lg font-label-sm text-label-sm">
+<a class="text-secondary dark:text-secondary-fixed-dim hover:text-primary dark:hover:text-primary-fixed-dim transition-colors duration-150" href="#">Политика конфиденциальности</a>
+<a class="text-secondary dark:text-secondary-fixed-dim hover:text-primary dark:hover:text-primary-fixed-dim transition-colors duration-150" href="#">Карта сайта</a>
+<a class="text-secondary dark:text-secondary-fixed-dim hover:text-primary dark:hover:text-primary-fixed-dim transition-colors duration-150" href="#">Реквизиты</a>
+</div>
+</div>
+</footer>
+<script>
+        // Simple scroll observer for header
+        const header = document.querySelector('header');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 20) {
+                header.classList.add('shadow-sm');
+            } else {
+                header.classList.remove('shadow-sm');
+            }
+        });
+    </script>
+</body></html>

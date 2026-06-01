@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="ru"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>АЛМАЗСЕРВИС — Промышленная автоматизация и электрооборудование</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&amp;family=Inter:wght@400;500&amp;family=JetBrains+Mono:wght@500&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-error": "#690005",
+                    "on-secondary": "#263143",
+                    "tertiary-container": "#a3b2ca",
+                    "on-tertiary-container": "#374559",
+                    "on-surface": "#dde3ee",
+                    "surface": "#0e141c",
+                    "surface-variant": "#2f353e",
+                    "secondary-container": "#3e495d",
+                    "surface-container-low": "#161c24",
+                    "outline-variant": "#534434",
+                    "surface-dim": "#0e141c",
+                    "secondary-fixed": "#d8e3fb",
+                    "error": "#ffb4ab",
+                    "tertiary-fixed": "#d5e3fd",
+                    "surface-bright": "#343a42",
+                    "on-surface-variant": "#d8c3ad",
+                    "surface-tint": "#ffb95f",
+                    "on-secondary-fixed": "#111c2d",
+                    "tertiary-fixed-dim": "#b9c7e0",
+                    "on-primary-container": "#613b00",
+                    "inverse-surface": "#dde3ee",
+                    "on-primary": "#472a00",
+                    "outline": "#a08e7a",
+                    "on-background": "#dde3ee",
+                    "on-tertiary": "#233144",
+                    "primary-container": "#f59e0b",
+                    "on-error-container": "#ffdad6",
+                    "surface-container-lowest": "#090f16",
+                    "on-secondary-fixed-variant": "#3c475a",
+                    "background": "#0e141c",
+                    "on-tertiary-fixed": "#0d1c2f",
+                    "primary": "#ffc174",
+                    "inverse-primary": "#855300",
+                    "inverse-on-surface": "#2b3139",
+                    "on-secondary-container": "#aeb9d0",
+                    "primary-fixed-dim": "#ffb95f",
+                    "on-tertiary-fixed-variant": "#3a485c",
+                    "on-primary-fixed-variant": "#653e00",
+                    "secondary-fixed-dim": "#bcc7de",
+                    "surface-container-highest": "#2f353e",
+                    "surface-container-high": "#242a33",
+                    "error-container": "#93000a",
+                    "tertiary": "#bfcde6",
+                    "primary-fixed": "#ffddb8",
+                    "secondary": "#bcc7de",
+                    "on-primary-fixed": "#2a1700",
+                    "surface-container": "#1a2028"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "md": "16px",
+                    "xl": "48px",
+                    "lg": "24px",
+                    "gutter": "16px",
+                    "sm": "8px",
+                    "base": "4px",
+                    "xs": "4px",
+                    "margin": "24px"
+            },
+            "fontFamily": {
+                    "body-lg": ["Inter"],
+                    "headline-lg-mobile": ["Barlow Condensed"],
+                    "headline-lg": ["Barlow Condensed"],
+                    "headline-md": ["Barlow Condensed"],
+                    "display-lg": ["Barlow Condensed"],
+                    "body-md": ["Inter"],
+                    "label-mono": ["JetBrains Mono"]
+            },
+            "fontSize": {
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "headline-lg-mobile": ["28px", {"lineHeight": "1.2", "fontWeight": "600"}],
+                    "headline-lg": ["32px", {"lineHeight": "1.2", "fontWeight": "600"}],
+                    "headline-md": ["24px", {"lineHeight": "1.2", "fontWeight": "600"}],
+                    "display-lg": ["48px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "body-md": ["16px", {"lineHeight": "1.5", "fontWeight": "400"}],
+                    "label-mono": ["12px", {"lineHeight": "1.0", "letterSpacing": "0.05em", "fontWeight": "500"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .technical-grid {
+            background-image: radial-gradient(circle, #1E293B 1px, transparent 1px);
+            background-size: 32px 32px;
+        }
+        .industrial-overlay {
+            background: linear-gradient(90deg, #0e141c 0%, rgba(14, 20, 28, 0.8) 50%, rgba(14, 20, 28, 0.4) 100%);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-surface font-body-md selection:bg-primary-container selection:text-on-primary-container">
+<header class="fixed top-0 w-full z-50 bg-surface/90 backdrop-blur-md border-b border-outline-variant">
+<div class="flex justify-between items-center h-16 px-margin max-w-[1440px] mx-auto">
+<div class="font-headline-md text-headline-md font-bold text-primary tracking-tighter">АЛМАЗСЕРВИС</div>
+<nav class="hidden md:flex gap-lg items-center">
+<a class="font-body-md text-body-md text-primary border-b-2 border-primary pb-1" href="#">Услуги</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-on-surface transition-colors" href="#">Проекты</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-on-surface transition-colors" href="#">О компании</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-on-surface transition-colors" href="#">Контакты</a>
+</nav>
+<div class="flex items-center gap-md">
+<span class="font-label-mono text-label-mono text-primary hidden sm:inline">+7 (800) 000-00-00</span>
+<button class="md:hidden text-primary">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</div>
+</header>
+<main class="pt-16">
+<section class="relative min-h-[870px] flex items-center overflow-hidden border-b border-outline-variant">
+<div class="absolute inset-0 z-0">
+<img alt="Industrial Control Panel" class="w-full h-full object-cover grayscale opacity-40 backdrop-contrast-[110%]" data-alt="A detailed wide-angle shot of a complex industrial electrical control panel with intricate color-coded wiring and technical components inside a modern manufacturing facility. The scene is captured in a high-tech functional industrial style with deep shadows and sharp focus on mechanical details. The lighting is cold and clinical, emphasizing the structural integrity and precision of high-end machinery automation systems." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA3T3hKxYqqFafGJGmAmdTo_cxg6e5Rmb4LKPAJilHx5NLsV0-q0nhijfrgCX8nnJS2-UIL6YMvD36DE4LRho7HdHsZMAdkfw_shv1HHxiaGiRye6YA2jjZ477Dt0OSSEXMsKXol66qpIixBzDC9HVBnDx46vbw_QNf1eGA5O1djzFOKAmRPrjRl64XrjrkQmJXGu-Bq7h8aOZPCBfLjQYgL_dAOl55_PHvp_Ew3l1BNcHNoEdlY9s-vP2WPyL0P2cW5lvp8ZTGmQ"/>
+<div class="absolute inset-0 industrial-overlay"></div>
+</div>
+<div class="relative z-10 px-margin max-w-[1440px] mx-auto w-full grid grid-cols-12 gap-gutter">
+<div class="col-span-12 md:col-span-8 flex flex-col gap-lg">
+<div class="flex items-center gap-sm">
+<div class="h-[1px] w-12 bg-primary-container"></div>
+<span class="font-label-mono text-label-mono text-primary-container tracking-widest">INDUSTRIAL AUTOMATION</span>
+</div>
+<h1 class="font-display-lg text-display-lg max-w-3xl leading-none">
+                        Электрощиты, автоматизация АЗС и ПНР под ключ
+                    </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-xl">
+                        10+ лет опыта в проектировании и производстве промышленного электрооборудования. Гарантируем стабильность и техническое мастерство.
+                    </p>
+<div class="flex flex-wrap gap-md mt-md">
+<button class="bg-primary-container text-on-primary-container font-label-mono text-label-mono py-md px-xl uppercase tracking-tighter hover:bg-primary transition-all active:scale-[0.98]">
+                            Получить расчёт
+                        </button>
+<button class="border border-outline text-on-surface font-label-mono text-label-mono py-md px-xl uppercase tracking-tighter hover:bg-surface-variant transition-all">
+                            Наши проекты
+                        </button>
+</div>
+</div>
+</div>
+<div class="absolute bottom-0 left-0 w-full bg-surface-container-lowest/80 backdrop-blur-sm border-t border-outline-variant">
+<div class="max-w-[1440px] mx-auto px-margin grid grid-cols-2 md:grid-cols-4 divide-x divide-outline-variant py-lg">
+<div class="flex flex-col gap-xs px-md first:pl-0">
+<span class="font-display-lg text-headline-lg text-primary">10+</span>
+<span class="font-label-mono text-label-mono text-on-surface-variant uppercase">лет на рынке</span>
+</div>
+<div class="flex flex-col gap-xs px-md">
+<span class="font-display-lg text-headline-lg text-primary">5</span>
+<span class="font-label-mono text-label-mono text-on-surface-variant uppercase">направлений</span>
+</div>
+<div class="flex flex-col gap-xs px-md">
+<span class="font-display-lg text-headline-lg text-primary">24ч</span>
+<span class="font-label-mono text-label-mono text-on-surface-variant uppercase">расчет сметы</span>
+</div>
+<div class="flex flex-col gap-xs px-md last:pr-0">
+<span class="font-display-lg text-headline-lg text-primary">РФ</span>
+<span class="font-label-mono text-label-mono text-on-surface-variant uppercase">все регионы</span>
+</div>
+</div>
+</div>
+</section>
+<section class="py-xl technical-grid">
+<div class="max-w-[1440px] mx-auto px-margin">
+<div class="mb-xl flex flex-col md:flex-row md:items-end justify-between gap-md">
+<div class="flex flex-col gap-sm">
+<span class="font-label-mono text-label-mono text-primary uppercase">Комплексные решения</span>
+<h2 class="font-headline-lg text-headline-lg uppercase tracking-tight">Наши услуги</h2>
+</div>
+<div class="h-[1px] flex-grow bg-outline-variant mx-lg hidden md:block mb-4"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-12 gap-md">
+<div class="md:col-span-8 group relative bg-surface-container border border-outline-variant overflow-hidden p-xl h-80 flex flex-col justify-end transition-all hover:border-primary">
+<div class="absolute top-0 right-0 p-lg opacity-10 group-hover:opacity-20 transition-opacity">
+<span class="material-symbols-outlined text-[120px]">precision_manufacturing</span>
+</div>
+<span class="font-label-mono text-label-mono text-on-surface-variant mb-base">01 / PRODUCTION</span>
+<h3 class="font-headline-md text-headline-md mb-md">Электрощиитовое оборудование</h3>
+<p class="font-body-md text-on-surface-variant max-w-md mb-lg">Сборка шкафов управления и распределительных щитов любой сложности по ГОСТ стандартам.</p>
+<a class="font-label-mono text-label-mono text-primary flex items-center gap-xs hover:underline" href="#">
+                            ПОДРОБНЕЕ <span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</a>
+</div>
+<div class="md:col-span-4 group bg-surface-container border border-outline-variant p-xl h-80 flex flex-col justify-end transition-all hover:border-primary">
+<span class="font-label-mono text-label-mono text-on-surface-variant mb-base">02 / STARTUP</span>
+<h3 class="font-headline-md text-headline-md mb-md">Пусконаладочные работы (ПНР)</h3>
+<a class="font-label-mono text-label-mono text-primary flex items-center gap-xs hover:underline" href="#">
+                            ПОДРОБНЕЕ <span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</a>
+</div>
+<div class="md:col-span-4 group relative bg-surface-container border border-outline-variant overflow-hidden h-80 transition-all hover:border-primary">
+<img alt="Self-service Terminal" class="absolute inset-0 w-full h-full object-cover grayscale opacity-30 group-hover:scale-105 transition-transform duration-500" data-alt="A sleek, modern self-service payment terminal at a gas station at night, illuminated by bright blue neon light strips and LED display panels. The design is utilitarian yet advanced, featuring industrial-grade materials like stainless steel and high-contrast digital interfaces. The atmosphere is quiet, technological, and reflects the precision of automated fueling systems under a dark evening sky." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBAji8rVb_cnxa8WenqczYm0GrTOfjepCGDgoSP5uFhrZUM851VBZ4kiRCViom-RlKeWQicmNNYVwq47I5LewHhzTlE_0eck0xHgtiUn922sS3y9rixYLI16yrm8yhAkJAdHUx9eU18IVnTVKxGGXBaZaZjfjaFrEsheTvxLB6l-u9O8vuJb-63k9Crp2sgId-GtL6ieBz7TpDe9c0fzBmTtPMQRXgkve4QFkBRZv0vx3lZ2xdn7I-99Q48ZL0RqhQYNBzVFPtXBA"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface to-transparent"></div>
+<div class="relative z-10 p-xl h-full flex flex-col justify-end">
+<span class="font-label-mono text-label-mono text-on-surface-variant mb-base">03 / TERMINALS</span>
+<h3 class="font-headline-md text-headline-md mb-md">Терминалы АЗС</h3>
+<a class="font-label-mono text-label-mono text-primary flex items-center gap-xs hover:underline" href="#">
+                                ПОДРОБНЕЕ <span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</a>
+</div>
+</div>
+<div class="md:col-span-4 group bg-surface-container border border-outline-variant p-xl h-80 flex flex-col justify-end transition-all hover:border-primary">
+<span class="font-label-mono text-label-mono text-on-surface-variant mb-base">04 / AUTOMATION</span>
+<h3 class="font-headline-md text-headline-md mb-md">Автоматизация АЗС</h3>
+<p class="font-body-md text-on-surface-variant mb-lg">Внедрение систем учета топлива и управления ТРК в единую цифровую экосистему.</p>
+<a class="font-label-mono text-label-mono text-primary flex items-center gap-xs hover:underline" href="#">
+                            ПОДРОБНЕЕ <span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</a>
+</div>
+<div class="md:col-span-4 group bg-surface-container border border-outline-variant p-xl h-80 flex flex-col justify-end transition-all hover:border-primary">
+<span class="font-label-mono text-label-mono text-on-surface-variant mb-base">05 / SYSTEMS</span>
+<h3 class="font-headline-md text-headline-md mb-md">Промышленная вентиляция</h3>
+<a class="font-label-mono text-label-mono text-primary flex items-center gap-xs hover:underline" href="#">
+                            ПОДРОБНЕЕ <span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+</section>
+<section class="bg-primary-container text-on-primary-container overflow-hidden">
+<div class="max-w-[1440px] mx-auto px-margin py-xl flex flex-col md:flex-row items-center justify-between gap-xl">
+<div class="flex flex-col gap-sm max-w-lg">
+<h2 class="font-display-lg text-headline-lg uppercase leading-none text-on-primary font-bold">Готовы начать проект?</h2>
+<p class="font-body-lg text-body-lg opacity-80">Оставьте заявку, и наши инженеры свяжутся с вами для предварительного расчета сметы в течение 24 часов.</p>
+</div>
+<form class="w-full md:w-auto flex flex-col md:flex-row gap-md items-end bg-on-primary/5 p-lg border border-on-primary/10">
+<div class="flex flex-col gap-xs w-full md:w-64">
+<label class="font-label-mono text-label-mono uppercase text-on-primary">Ваше имя</label>
+<input class="w-full bg-on-primary/10 border-none text-on-primary placeholder:text-on-primary/40 font-body-md focus:ring-1 focus:ring-on-primary" placeholder="Инженер/Менеджер" type="text"/>
+</div>
+<div class="flex flex-col gap-xs w-full md:w-64">
+<label class="font-label-mono text-label-mono uppercase text-on-primary">Телефон</label>
+<input class="w-full bg-on-primary/10 border-none text-on-primary placeholder:text-on-primary/40 font-body-md focus:ring-1 focus:ring-on-primary" placeholder="+7 (___) ___-__-__" type="tel"/>
+</div>
+<button class="w-full md:w-auto bg-on-primary text-primary-container py-md px-xl font-label-mono text-label-mono uppercase tracking-widest hover:bg-on-primary/90 transition-colors" type="submit">
+                        Отправить
+                    </button>
+</form>
+</div>
+</section>
+</main>
+<footer class="bg-surface-container-lowest border-t border-outline-variant w-full py-lg">
+<div class="flex flex-col md:flex-row justify-between items-center px-margin max-w-[1440px] mx-auto gap-md">
+<div class="flex flex-col items-center md:items-start gap-sm">
+<div class="font-headline-md text-headline-md text-on-surface uppercase tracking-tighter">АлмазСервис</div>
+<p class="font-label-mono text-label-mono opacity-60">© 2024 ООО «АлмазСервис». Все права защищены.</p>
+</div>
+<div class="flex flex-wrap justify-center gap-lg">
+<a class="font-label-mono text-label-mono text-on-surface-variant hover:underline" href="#">Политика конфиденциальности</a>
+<a class="font-label-mono text-label-mono text-on-surface-variant hover:underline" href="#">Условия использования</a>
+<a class="font-label-mono text-label-mono text-on-surface-variant hover:underline" href="#">Sitemap</a>
+</div>
+<div class="flex gap-md">
+<a class="w-10 h-10 flex items-center justify-center border border-outline-variant hover:border-primary transition-colors text-on-surface-variant hover:text-primary" href="#">
+<span class="material-symbols-outlined text-[20px]">share</span>
+</a>
+<a class="w-10 h-10 flex items-center justify-center border border-outline-variant hover:border-primary transition-colors text-on-surface-variant hover:text-primary" href="#">
+<span class="material-symbols-outlined text-[20px]">mail</span>
+</a>
+</div>
+</div>
+</footer>
+<script>
+        // Smooth scroll implementation if needed
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+
+        // Header scroll effect
+        window.addEventListener('scroll', () => {
+            const header = document.querySelector('header');
+            if (window.scrollY > 20) {
+                header.classList.add('bg-surface/95', 'shadow-2xl');
+            } else {
+                header.classList.remove('bg-surface/95', 'shadow-2xl');
+            }
+        });
+    </script>
+</body></html>

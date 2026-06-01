@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <title>АлмазСервис — C + UX PlexPoint</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root { --bg:#FAFAF8; --surface:#fff; --text:#1A202C; --muted:#718096; --primary:#C05621; --border:#E8E4DE; }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    body { font-family:Inter,sans-serif; background:var(--bg); color:var(--text); width:1440px; }
+    .wrap { padding:0 80px 64px; }
+    .tag { font-size:11px; color:#A0AEC0; padding:12px 0 0; }
+    header { display:flex; align-items:center; justify-content:space-between; padding:16px 0; border-bottom:1px solid var(--border); position:sticky; top:0; background:var(--bg); z-index:5; }
+    .logo { font-weight:700; font-size:20px; color:#2D3748; }
+    nav { display:flex; gap:24px; font-size:14px; color:var(--muted); }
+    .head-r { display:flex; gap:12px; align-items:center; }
+    .btn { padding:12px 24px; border-radius:4px; font-weight:600; font-size:14px; border:none; cursor:pointer; text-decoration:none; display:inline-block; }
+    .btn-p { background:var(--primary); color:#fff; }
+    .btn-g { background:transparent; color:#2D3748; border:1px solid var(--border); }
+    .intro { text-align:center; padding:56px 0 28px; }
+    .intro h1 { font-size:36px; line-height:1.2; max-width:820px; margin:0 auto 28px; font-weight:700; }
+    .tiles { display:grid; grid-template-columns:1fr 1fr; gap:20px; }
+    .tile { display:grid; grid-template-columns:120px 1fr; gap:16px; padding:20px; background:var(--surface); border:1px solid var(--border); text-decoration:none; color:inherit; }
+    .tile-ph { background:#F0EDE8; border-radius:4px; min-height:90px; }
+    .tile-brand { color:var(--primary); font-size:11px; font-weight:700; letter-spacing:.06em; text-transform:uppercase; }
+    .tile-title { font-weight:600; display:block; margin:6px 0; }
+    .tile-sub { font-size:13px; color:var(--muted); display:block; }
+    .tile-more { font-size:13px; color:var(--primary); margin-top:8px; display:block; }
+    .spot { display:grid; grid-template-columns:1fr 1fr; gap:40px; align-items:center; padding:56px 0; border-top:1px solid var(--border); }
+    .spot.rev { direction:rtl; } .spot.rev > * { direction:ltr; }
+    .spot-ph { min-height:240px; background:#F0EDE8; border-radius:4px; }
+    .spot-eyebrow { color:var(--primary); font-size:12px; font-weight:600; text-transform:uppercase; margin-bottom:12px; }
+    .spot h2 { font-size:26px; margin-bottom:12px; }
+    .spot p { color:var(--muted); line-height:1.65; margin-bottom:20px; }
+    .lead { padding:56px 0; background:#fff; margin:0 -80px; padding-left:80px; padding-right:80px; border-top:1px solid var(--border); }
+    .lead h2 { font-size:26px; margin-bottom:8px; }
+    .lead > p { color:var(--muted); margin-bottom:24px; }
+    .form label { display:block; font-size:13px; margin-bottom:6px; }
+    .form input { width:100%; max-width:400px; padding:10px; margin-bottom:16px; border:1px solid var(--border); border-radius:4px; }
+    .checks { list-style:none; margin:12px 0 24px; }
+    .checks li { margin:8px 0; }
+    footer { margin-top:40px; font-size:12px; color:#A0AEC0; }
+    .foot-cta { background:#2D3748; color:#fff; padding:36px 40px; margin-bottom:28px; display:flex; justify-content:space-between; align-items:center; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <p class="tag">Концепция C (light/terracotta) · поведение как PlexPoint · 1440px</p>
+    <header>
+      <div class="logo">АлмазСервис</div>
+      <nav><span>Услуги</span><span>Проекты</span><span>О компании</span><span>Контакты</span></nav>
+      <div class="head-r">
+        <a class="btn btn-g" href="#zayavka">Обратная связь</a>
+        <a class="btn btn-p" href="#zayavka">Стать клиентом</a>
+      </div>
+    </header>
+    <section class="intro">
+      <h1>Электрощиты, автоматизация АЗС и ПНР под ключ</h1>
+      <a class="btn btn-p" href="#zayavka">Стать клиентом</a>
+    </section>
+    <section class="tiles">
+      <a class="tile" href="#usluga-shchity"><div class="tile-ph"></div><div><span class="tile-brand">Щиты</span><span class="tile-title">Электрощиты</span><span class="tile-sub">Проектирование и производство</span><span class="tile-more">Узнать больше</span></div></a>
+      <a class="tile" href="#usluga-pnr"><div class="tile-ph"></div><div><span class="tile-brand">ПНР</span><span class="tile-title">Пусконаладка</span><span class="tile-sub">Сдача под ключ</span><span class="tile-more">Узнать больше</span></div></a>
+      <a class="tile" href="#usluga-terminy"><div class="tile-ph"></div><div><span class="tile-brand">Терминалы</span><span class="tile-title">Терминалы АЗС</span><span class="tile-sub">Самообслуживание</span><span class="tile-more">Узнать больше</span></div></a>
+      <a class="tile" href="#usluga-azs"><div class="tile-ph"></div><div><span class="tile-brand">АЗС</span><span class="tile-title">Автоматизация АЗС</span><span class="tile-sub">Комплексы под ключ</span><span class="tile-more">Узнать больше</span></div></a>
+    </section>
+    <section class="spot" id="usluga-shchity"><div class="spot-ph"></div><div><p class="spot-eyebrow">Щиты</p><h2>Электрощитовое оборудование</h2><p>Проектирование, сборка и поставка для промышленности.</p><a class="btn btn-p" href="#">Узнать больше</a></div></section>
+    <section class="spot rev" id="usluga-azs"><div class="spot-ph"></div><div><p class="spot-eyebrow">АЗС</p><h2>Автоматизация АЗС</h2><p>Терминалы, ПО и интеграция под ключ.</p><a class="btn btn-p" href="#">Узнать больше</a></div></section>
+    <section class="lead" id="zayavka">
+      <h2>Оставьте заявку</h2>
+      <p>Свяжемся с вами в ближайшее время</p>
+      <div class="form">
+        <label>Телефон</label><input type="tel">
+        <label>Населённый пункт</label><input type="text">
+        <p style="margin:16px 0 8px;font-weight:600">Что вас интересует?</p>
+        <ul class="checks">
+          <li><label><input type="checkbox"> Электрощиты</label></li>
+          <li><label><input type="checkbox"> ПНР</label></li>
+          <li><label><input type="checkbox"> Терминалы АЗС</label></li>
+          <li><label><input type="checkbox"> Автоматизация АЗС</label></li>
+        </ul>
+        <button class="btn btn-p">Оставить заявку</button>
+      </div>
+    </section>
+    <div class="foot-cta"><p style="font-size:18px">Первый шаг к сотрудничеству</p><a class="btn btn-p" href="#zayavka" style="background:#fff;color:#2D3748">Оставить заявку</a></div>
+    <footer>© ООО «АлмазСервис»</footer>
+  </div>
+</body>
+</html>

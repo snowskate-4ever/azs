@@ -1,0 +1,15 @@
+---
+description: Google Stitch MCP — сайт АлмазСервис
+globs: docs/**/*
+alwaysApply: true
+---
+
+# Stitch MCP — АлмазСервис
+
+1. Использовать **Stitch MCP** (`generate_screen_from_text` и др.), если сервер подключён.
+2. Настройка: [help/Настройка Google Stitch MCP в Cursor.md](../help/Настройка%20Google%20Stitch%20MCP%20в%20Cursor.md).
+3. Промпты A/B/C: `docs/stitch/` — **не более 3 полных генераций** до выбора заказчиком.
+4. Figma: https://www.figma.com/design/cmOwLsjvrI5aHxHKqXckb4
+5. Контекст чата: [chat/2026-06-01-cursor-handoff.md](../chat/2026-06-01-cursor-handoff.md).
+
+При «No tools» у stitch — см. troubleshooting в help.
